@@ -1,0 +1,1 @@
+python test.py --checkpoint_path GraspData/checkpoint-rs.tar --visualize
